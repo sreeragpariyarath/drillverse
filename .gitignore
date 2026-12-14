@@ -1,3 +1,8 @@
 node_modules/
 dist/
 test-results/
+
+# Local artwork, test captures and submission files
+/design/
+/evidence/
+/releases/
