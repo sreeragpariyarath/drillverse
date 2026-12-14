@@ -1,0 +1,42 @@
+{
+  "name": "drillverse",
+  "version": "0.8.0",
+  "description": "DRILLVERSE browser mining game",
+  "scripts": {
+    "test": "vitest run",
+    "build": "tsc --noEmit && vite build && node scripts/check-platform.mjs standalone",
+    "dev": "vite",
+    "preview": "vite preview",
+    "e2e": "node tests/browser.mjs",
+    "biomes": "node tests/biomes.mjs",
+    "profile": "node tests/profile.mjs",
+    "balance": "VITE_BALANCE=1 vitest run tests/balance.test.ts --reporter=verbose",
+    "crazygames": "tsc --noEmit && vite build --mode crazygames && node scripts/check-platform.mjs crazygames",
+    "showroom": "node tests/shop.mjs",
+    "test:render": "node tests/render-budget.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/exo-2": "^5.3.1",
+    "@fontsource/inter": "^5.3.1",
+    "@fontsource/rajdhani": "^5.3.1",
+    "lucide-react": "^1.91.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "playwright": "^1.66.0",
+    "prettier": "^3.10.2",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "private": true
+}

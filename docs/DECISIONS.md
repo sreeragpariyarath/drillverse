@@ -1,0 +1,12 @@
+# Decisions and unresolved items
+- Title Deepcore Rush (working title; earlier typo “sweep core rush” refers to this game). Check trademark/store availability before release.
+- Real 3D rendering, fixed planar 2.5D gameplay, auto descent, horizontal steering. Not free-roaming 3D.
+- Earlier Canvas/Pixi proposals superseded by Three.js target. Existing v0.1 is dependency-free WebGL2 JavaScript; preserve it, audit reusable rules, prefer modular rebuild if necessary. Rapier deferred unless custom physics proves inadequate.
+- First-play path: short skippable startup scene, at most one intentional click/tap before gameplay; no blocking logo sequence. Garage after first run.
+- 5 biomes, 4 drill tiers, 12 upgrades, 3 abilities, 24 proposed perks, 30 minerals in target release. Earlier 60-mineral example was aspirational; start with 30. 17 named terrain/object types in GDD plus optional eighteenth moving hazard (lava worm). P0 vertical slice smaller; full five biomes P1, not optional if marketing promises them.
+- Three permanent currencies (ore, crystals, core fragments); ability energy is temporary only if balancing supports it. Baseline abilities use cooldowns, energy not required initially. No premium currency.
+- Daily challenge UTC seed and standardized drill; local records only. No server leaderboard.
+- Runs settle once on death or voluntary cash-out. Revive choice precedes settlement; no reward for failed ads. Checkpoint/settlement behavior needs explicit implementation and tests. Preserve legacy progression only if safe migration is designed; v0.1 key deepcore.v1 differs from new version.
+- Performance target initial compressed download <5 MB, total <10 MB, 60 FPS capable devices, 30 FPS low mode. These are targets, not measured. No paid infrastructure planned; optional hosting/account costs not guaranteed zero.
+- User wants fast delivery, not multi-week research. Milestones are dependencies, not time estimates. Do minimum robust testing; do not skip runtime validation.
+- Platform facts in prior research are historical claims as of Dec 2026 and not independently rechecked in this handover. See PLATFORMS.md for official verification links.

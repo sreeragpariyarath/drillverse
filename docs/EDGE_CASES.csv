@@ -1,0 +1,185 @@
+﻿ID,System,Scenario,Expected outcome,Priority,Test type,Status,Evidence
+E001,Startup,WebGL2 unsupported,Compatibility message and no crash,P0,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E002,Startup,GPU init failure,Retry or clear recovery error,P0,Unit/integration/browser as appropriate,Not tested,
+E003,Startup,GPU context lost,Pause and reconstruct or checkpoint reload,P0,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E004,Startup,Essential asset missing,Bounded retry and actionable error,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/boot.mjs
+E005,Startup,Optional asset missing,Fallback asset,P0,Unit/integration/browser as appropriate,Partial coverage,tests/render-budget.mjs
+E006,Startup,Shader compile failure,Simpler material,P0,Unit/integration/browser as appropriate,Not tested,
+E007,Startup,SDK init failure,Continue only where platform permits,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/drillverse.test.ts
+E008,Startup,Slow connection,"Real progress, minimal initial payload",P0,Unit/integration/browser as appropriate,Not tested,
+E009,Startup,Offline after load,"Gameplay continues, preserve progress",P0,Unit/integration/browser as appropriate,Partial coverage,tests/routes.mjs
+E010,Startup,Loading hangs,Timeout and retry,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/boot.mjs
+E011,Startup,Repeated start clicks,One engine instance,P0,Unit/integration/browser as appropriate,Partial coverage,tests/routes.mjs
+E012,Startup,Nested iframe,Relative paths and input work,P0,Unit/integration/browser as appropriate,Not tested,
+E013,Startup,Storage blocked,Session fallback warning,P0,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E014,Input,Opposite keys,Neutral input,P1,Unit/integration/browser as appropriate,Not tested,
+E015,Input,Key released while hidden,Clear held keys,P1,Unit/integration/browser as appropriate,Not tested,
+E016,Input,Focus lost,Pause or clear controls,P1,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E017,Input,Finger leaves canvas,Pointer capture and safe release,P1,Unit/integration/browser as appropriate,Not tested,
+E018,Input,Pointer cancelled,Reset steering,P1,Unit/integration/browser as appropriate,Not tested,
+E019,Input,Multiple fingers,One steering pointer,P1,Touch emulation,Passed in Chromium,tests/mobile.mjs
+E020,Input,Ability tap triggers steering,Isolate UI events,P1,Touch emulation,Passed in Chromium,tests/mobile.mjs
+E021,Input,Keyboard and mouse simultaneously,Defined precedence,P1,Unit/integration/browser as appropriate,Not tested,
+E022,Input,Page scroll during steering,Prevent unwanted scrolling in game area,P1,Unit/integration/browser as appropriate,Not tested,
+E023,Input,Rotation midrun,Pause resize preserve run,P1,Touch emulation,Passed in Chromium,tests/mobile.mjs
+E024,Input,Resize,Camera and HUD update,P1,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E025,Input,Mobile browser chrome height changes,Reflow viewport,P1,Unit/integration/browser as appropriate,Not tested,
+E026,Input,Tiny iframe,Compact HUD,P1,Unit/integration/browser as appropriate,Not tested,
+E027,Input,Ultrawide,Fixed fair visible world width,P1,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E028,Input,High DPR,Cap renderer density,P1,Unit/integration/browser as appropriate,Not tested,
+E029,Input,Fullscreen denied,Continue normally,P1,Unit/integration/browser as appropriate,Not tested,
+E030,Input,Hybrid input device,Both input methods supported,P1,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E031,Physics,High speed tunneling,Swept collision or substeps,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E032,Physics,Multiple simultaneous contacts,Deterministic resolution,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E033,Physics,Drill trapped,Resolve overlap or controlled escape,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/dive-pass.test.ts
+E034,Physics,World boundary,Clamp,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E035,Physics,All routes blocked,Generate viable route,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E036,Physics,Chunk seam invalid,Validate adjacency,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E037,Physics,Chunk unavailable,Prefetch or controlled pause,P0,Unit/integration/browser as appropriate,Partial coverage,tests/dive-pass.test.ts
+E038,Physics,Destroyed chunk reloads,Preserve destruction delta,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E039,Physics,Explosion crosses chunk,Process adjacent terrain,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E040,Physics,Duplicate explosion hits,Destroy once,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E041,Physics,Massive chain,Bound processing and preserve gameplay consequences,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E042,Physics,Cosmetic debris overlaps player,No accidental damage,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/render-budget.mjs
+E043,Physics,Collapse into occupied space,Occupancy check,P0,Unit/integration/browser as appropriate,Not tested,
+E044,Physics,Huge coordinates,Rebase rendering origin,P0,Unit/integration/browser as appropriate,Partial coverage,tests/dive-pass.test.ts
+E045,Physics,NaN simulation,Recover affected state,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E046,Physics,Cinematic movement,Disable physics and input,P0,Unit/integration/browser as appropriate,Not tested,
+E047,Physics,Long frame,Bound catch-up,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E048,Physics,Legacy queue survives restart,Clear queue and run IDs,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E049,Physics,Combo bonus repeated without increment,Award only threshold crossing,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E050,Gameplay,Hull exactly zero,Death once,P1,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E051,Gameplay,Multiple fatal sources,One terminal transition,P1,Unit/integration/browser as appropriate,Not tested,
+E052,Gameplay,Repair and fatal damage together,Explicit event precedence,P1,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E053,Gameplay,Hull above maximum,Clamp,P1,Unit/integration/browser as appropriate,Not tested,
+E054,Gameplay,Heat above maximum,Clamp and defined overheat,P1,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E055,Gameplay,Negative heat,Clamp,P1,Unit/integration/browser as appropriate,Not tested,
+E056,Gameplay,All abilities together,Defined stacking,P1,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E057,Gameplay,Pause during ability,Freeze timers,P1,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E058,Gameplay,Death during perk selection,No race,P1,Unit/integration/browser as appropriate,Not tested,
+E059,Gameplay,Multiple milestones crossed,Process ordered milestones,P1,Unit/integration/browser as appropriate,Not tested,
+E060,Gameplay,Huge combo,Bound multiplier and visuals,P1,Unit/integration/browser as appropriate,Not tested,
+E061,Gameplay,Extreme upgrade speed,Cap stats safely,P1,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E062,Gameplay,Cannot afford upgrade,Free retry and resource floor,P1,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E063,Gameplay,All upgrades maxed,Record and challenge progression,P1,Unit/integration/browser as appropriate,Not tested,
+E064,Gameplay,Rare resource never generated,Bounded rarity or guarantees,P1,Unit/integration/browser as appropriate,Not tested,
+E065,Gameplay,Very long run,Bounded memory and scaling,P1,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E066,Gameplay,Idle player,Predictable simulation without forced ad,P1,Unit/integration/browser as appropriate,Not tested,
+E067,Gameplay,Daily ends midrun,Original challenge seed,P1,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E068,Gameplay,Unusable perk offer,Filter incompatible perks,P1,Unit/integration/browser as appropriate,Not tested,
+E069,Gameplay,Rewarded revive and cash-out race,One outcome,P1,Unit/integration/browser as appropriate,Not tested,
+E070,Save and economy,Double-click purchase,Atomic operation,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E071,Save and economy,Insufficient currency,Reject unchanged,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E072,Save and economy,Negative currency,Validate and repair,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E073,Save and economy,Overflow currency,Safe integer limits,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E074,Save and economy,Upgrade exceeds max,Reject,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E075,Save and economy,Duplicate pickup,Unique collection state,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E076,Save and economy,Duplicate run settlement,Idempotent transaction,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E077,Save and economy,Refresh during purchase,Last committed state,P0,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E078,Save and economy,Refresh midrun,Recover checkpoint or documented safe settlement,P0,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E079,Save and economy,Refresh reward screen,No duplicate reward,P0,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E080,Save and economy,Corrupt JSON,Valid backup recovery,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E081,Save and economy,Old schema,Migrate,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/drillverse.test.ts
+E082,Save and economy,Newer schema,Preserve original read-only,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E083,Save and economy,Quota exceeded,Compact and warn,P0,Unit/integration/browser as appropriate,Partial coverage,tests/drillverse.test.ts
+E084,Save and economy,Incognito,Persistence warning,P0,Unit/integration/browser as appropriate,Not tested,
+E085,Save and economy,Multiple tabs,Detect conflicts,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/core.test.ts
+E086,Save and economy,Cloud sync error,SDK-supported recovery,P0,Unit/integration/browser as appropriate,Not tested,
+E087,Save and economy,Guest login,Documented migration,P0,Unit/integration/browser as appropriate,Not tested,
+E088,Save and economy,Clock changes,UTC challenge policy,P0,Unit/integration/browser as appropriate,Not tested,
+E089,Save and economy,Edited local save,Validate; no trusted ranking,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E090,Save and economy,Accidental reset,Explicit confirmation,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/routes.mjs
+E091,Save and economy,Update during active run,Compatible checkpoint or safe recovery,P0,Unit/integration/browser as appropriate,Partial coverage,tests/dive-pass.test.ts
+E092,Ads,Basic Launch,Hide ads and rewarded offers,P0,Unit/integration/browser as appropriate,Not tested,
+E093,Ads,No ad inventory,Continue normally,P0,Unit/integration/browser as appropriate,Not tested,
+E094,Ads,Ad blocker,No dead end,P0,Unit/integration/browser as appropriate,Not tested,
+E095,Ads,Ad cooldown,Continue without ad,P0,Unit/integration/browser as appropriate,Not tested,
+E096,Ads,Rewarded failure,No reward and cash-out remains,P0,Unit/integration/browser as appropriate,Not tested,
+E097,Ads,Rewarded cancelled,Preserve choices,P0,Unit/integration/browser as appropriate,Not tested,
+E098,Ads,Repeated ad clicks,One pending request,P0,Unit/integration/browser as appropriate,Not tested,
+E099,Ads,Duplicate callback,Handle once,P0,Unit/integration/browser as appropriate,Not tested,
+E100,Ads,Late callback,Ignore stale op ID,P0,Unit/integration/browser as appropriate,Not tested,
+E101,Ads,Unresolved ad request,SDK-compliant recovery,P0,Unit/integration/browser as appropriate,Not tested,
+E102,Ads,Ad starts while paused,Independent pause reasons,P0,Unit/integration/browser as appropriate,Not tested,
+E103,Ads,Tab hidden during ad,No hidden resume,P0,Unit/integration/browser as appropriate,Not tested,
+E104,Ads,Muted before ad,Restore previous mute,P0,Unit/integration/browser as appropriate,Not tested,
+E105,Ads,Disconnect during ad,Preserve earned progress,P0,Unit/integration/browser as appropriate,Not tested,
+E106,Ads,Refresh during ad,No duplicate reward,P0,Unit/integration/browser as appropriate,Not tested,
+E107,Ads,Revive inside hazard,Safe placement and invulnerability,P0,Unit/integration/browser as appropriate,Not tested,
+E108,Ads,SDK outside intended portal,Standalone adapter,P0,Unit/integration/browser as appropriate,Not tested,
+E109,Ads,Wrong SDK in build,Build validation fails,P0,Unit/integration/browser as appropriate,Passed targeted test,scripts/check-platform.mjs
+E110,Render and audio,Mass block destruction,Particle and debris caps,P1,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E111,Render and audio,Too many floating texts,Merge reward messages,P1,Unit/integration/browser as appropriate,Not tested,
+E112,Render and audio,Excessive shake,Clamp and setting,P1,Unit/integration/browser as appropriate,Not tested,
+E113,Render and audio,Bloom obscures hazards,Limit intensity,P1,Unit/integration/browser as appropriate,Not tested,
+E114,Render and audio,Explosion hides drill,Maintain silhouette,P1,Unit/integration/browser as appropriate,Not tested,
+E115,Render and audio,Weak GPU,Reduce quality,P1,Unit/integration/browser as appropriate,Open · below target,tests/profile.mjs · software WebGL
+E116,Render and audio,Thermal throttling,Reduce resolution/effects,P1,Unit/integration/browser as appropriate,Not tested,
+E117,Render and audio,Quality oscillates,Hysteresis,P1,Unit/integration/browser as appropriate,Not tested,
+E118,Render and audio,Restart leaks GPU objects,Dispose/reuse,P1,Unit/integration/browser as appropriate,Partial coverage,tests/render-budget.mjs
+E119,Render and audio,Autoplay blocked,Unlock on gesture,P1,Unit/integration/browser as appropriate,Not tested,
+E120,Render and audio,Headphones disconnected,Recover output when supported,P1,Unit/integration/browser as appropriate,Not tested,
+E121,Render and audio,Audio suspended,Resume on permitted gesture,P1,Unit/integration/browser as appropriate,Not tested,
+E122,Render and audio,Overlapping explosions,Voice cap,P1,Unit/integration/browser as appropriate,Not tested,
+E123,Render and audio,Music loop clicks,Seamless loop,P1,Unit/integration/browser as appropriate,Not tested,
+E124,Render and audio,Mute during transition,Consistent bus state,P1,Unit/integration/browser as appropriate,Not tested,
+E125,Render and audio,Focus loss,Pause game audio,P1,Unit/integration/browser as appropriate,Not tested,
+E126,UI,Large currency,Compact numbers,P1,Unit/integration/browser as appropriate,Not tested,
+E127,UI,Long translations,Wrap and flexible layout,P1,Unit/integration/browser as appropriate,Not tested,
+E128,UI,HUD overlaps controls,Responsive constraints,P1,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E129,UI,Nested modals,Controlled stack,P1,Unit/integration/browser as appropriate,Not tested,
+E130,UI,Escape closes wrong screen,Central navigation,P1,Unit/integration/browser as appropriate,Passed targeted test,tests/routes.mjs
+E131,UI,Disabled button clicked,Handler rejects,P1,Unit/integration/browser as appropriate,Not tested,
+E132,UI,Mobile hover stuck,Touch styles,P1,Unit/integration/browser as appropriate,Not tested,
+E133,UI,Accidental purchase,Clear price and major confirmation,P1,Unit/integration/browser as appropriate,Not tested,
+E134,UI,Ability unavailable,Cooldown display,P1,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E135,UI,Loading animation hangs,Recovery state,P1,Unit/integration/browser as appropriate,Not tested,
+E136,UI,Rapid screen changes,Cancel stale transitions,P1,Unit/integration/browser as appropriate,Not tested,
+E137,UI,Colour vision deficiency,Shape and colour distinctions,P1,Unit/integration/browser as appropriate,Not tested,
+E138,UI,Motion sensitivity,Reduced shake/flashing,P1,Unit/integration/browser as appropriate,Not tested,
+E139,UI,Keyboard-only use,Visible focus and navigation,P1,Unit/integration/browser as appropriate,Partial coverage,tests/routes.mjs
+E140,UI,Browser zoom,Reflow,P1,Unit/integration/browser as appropriate,Not tested,
+E141,UI,UI over ads,Controlled layers,P1,Unit/integration/browser as appropriate,Not tested,
+E142,Combined,Death explosion milestone same frame,Deterministic reward and one summary,P0,Unit/integration/browser as appropriate,Partial coverage,tests/core.test.ts · see docs/PROGRESS.md
+E143,Combined,Purchase then refresh,Consistent balance and level,P0,Unit/integration/browser as appropriate,Passed in Chromium,tests/browser.mjs
+E144,Combined,Rotate during ad,Resize no restart,P0,Unit/integration/browser as appropriate,Not tested,
+E145,Combined,Hide tab during ability,Freeze cooldown and duration,P0,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E146,Combined,Context loss during explosion,Pause and reconstruct,P0,Unit/integration/browser as appropriate,Not tested,
+E147,Combined,Purchase during save sync,No silent overwrite,P0,Unit/integration/browser as appropriate,Not tested,
+E148,Combined,Revive in hazard,Safe placement,P0,Unit/integration/browser as appropriate,Not tested,
+E149,Combined,New run with old callbacks,Ignore old run ID,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/lifecycle.test.ts
+E150,Combined,Offline daily completion,Local record only,P0,Unit/integration/browser as appropriate,Not tested,
+E151,Combined,Quality change during chain,Identical simulation result,P0,Unit/integration/browser as appropriate,Passed targeted test,tests/render-budget.mjs
+E152,Combined,Exit during pickup animation,Earned reward committed according to settlement policy,P0,Unit/integration/browser as appropriate,Partial coverage,tests/browser.mjs · screenshots or related flows only
+E153,Combined,Repeated lifecycle stop,Idempotent platform transition,P0,Mock SDK,Passed with mock,tests/drillverse.test.ts
+E154,Combined,React StrictMode remount,No duplicate RAF or listeners,P0,Unit/integration/browser as appropriate,Not tested,
+E155,Save,Legacy run pending,Import once and retain old key,P0,Integration,Passed,tests/drillverse.test.ts
+E156,Save,Restore with pending events,Preserve simulation across nine world/rig pairs,P0,Integration,Passed,tests/drillverse.test.ts
+E157,Progression,Duplicate equipment slot,Reject duplicate module,P0,Unit,Passed,tests/drillverse.test.ts
+E158,Progression,Buy machine and world separately,Charge shared Gold once per unlock,P0,Integration,Passed,tests/drillverse.test.ts
+E159,World,Themed world generation,Keep a traversable route,P0,Seed sampling,Passed for 30000 sections,tests/drillverse.test.ts
+E160,Platform,Basic Launch in portal,Match real SDK lifecycle,P0,Portal,Pending,
+E161,Gameplay,Miss last power-up lane,Continue drilling without granting a missed perk,P1,Unit,Regression added,tests/drillverse.test.ts
+E162,Save,Import v3 record and paid missions,Retain best depths and balance without re-awarding missions,P0,Unit,Passed,tests/drillverse.test.ts
+E163,Gameplay,Cross a power-up row with multiple choices,Grant only the contacted bonus once,P0,Unit,Passed,tests/drillverse.test.ts
+E164,Gameplay,Approach power-ups at maximum speed on a small phone,Keep sufficient visibility and reaction time,P1,Physical device,Pending,
+E165,UI,Switch workshop modes with differing content heights,Keep tab row and machine fixed,P1,Browser,Passed at six sizes,tests/tray.mjs
+E166,Rendering,Block above crystal removed,Keep intact facet transforms stable,P1,Chromium,Passed,tests/crystals.mjs
+E167,UI,Landscape HUD and small portrait controls,Keep controls at least 44px and separate from prompts,P1,Chromium,Passed in emulation,tests/mobile.mjs
+E168,UI,Combo masks pickup,Keep independent confirmation and gem multiplier,P1,Chromium,Passed in emulation,tests/bonus.mjs
+E169,UI,Recovered full bonus list,Keep resume reachable and exclude used bonuses from count,P1,Chromium,Passed in emulation,tests/active.mjs
+E170,Save,Returning specialist owners,Retain purchased colors and gear while updating locked defaults,P1,Vitest,Passed,tests/drillverse.test.ts
+E171,UI,World selection with optional specialist,Charge independently and permit off-world machine,P1,Chromium,Passed,tests/specialists.mjs
+E172,Rendering,Shared paint makes machines look alike,Compare shapes and white silhouettes,P1,Chromium,Inspected,evidence/fleet.png
+E173,Input,Touch ends before simulation tick,Keep brief steering input on tap and quick swipe but clear on cancellation,P0,Chromium,Passed in emulation,tests/mobile.mjs
+E174,UI,Stalled world and menu image requests,Render embedded copies behind full artwork,P1,Chromium,Passed in emulation,tests/menu-art.mjs
+E175,Input,Hold mine while tapping an ability,Keep screen-half steering separate from HUD actions,P0,Chromium,Passed in emulation,tests/mobile.mjs
+E176,Encounters,Checkpoint during attack,Resume timer and never repeat impact,P0,Vitest,Automated,tests/difficulty.test.ts
+E177,Encounters,Trap broken remotely,Avoid contact damage and preserve safe route,P0,Vitest,Automated,tests/difficulty.test.ts
+E178,Rendering,Encounter atlas unavailable,Use procedural enemies and traps without changing collisions,P1,Mobile,Manual check pending,src/rendering/hunters.ts
+E179,Surface Mines,Resume during heat attack,Apply heat and damage only once,P0,Vitest,Passed,tests/difficulty.test.ts
+E180,Rendering,Perk icon sheet delayed,Redraw pending labels with icons,P1,Chromium,Passed,tests/late-icons.mjs
+E181,Patrols,Reload during smaller attack,Restore the lane and countdown exactly once,P0,Vitest,Passed,tests/difficulty.test.ts
+E182,Economy,Boost stack with remote chain,Keep remote payouts independent of combo and frenzy,P0,Vitest,Passed,tests/study.test.ts
+E183,Terrain,Trap next to route,Keep a safe lane and allow remote clearing,P0,Vitest,Passed,tests/difficulty.test.ts
+E184,Contracts,UTC date rollover and duplicate settlement,Pay once and retain machine mastery,P0,Vitest,Passed,tests/season.test.ts

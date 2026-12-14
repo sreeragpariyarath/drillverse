@@ -1,0 +1,1 @@
+import type {Game} from "../engine/game";export function display(root:ShadowRoot,game:Game):void

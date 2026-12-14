@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="data:," />
+    <title>DRILLVERSE</title>
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <style>
+      @font-face {
+        font-family: "Exo 2";
+        font-weight: 900;
+        font-style: italic;
+        font-display: block;
+        src: url(data:font/woff2;base64,__FONT_EXO__) format("woff2");
+      }
+      @font-face {
+        font-family: "Barlow Condensed";
+        font-weight: 700;
+        font-display: block;
+        src: url(data:font/woff2;base64,__FONT_BARLOW__) format("woff2");
+      }
+      body {
+        margin: 0;
+        background: #0a0a10;
+        color: white;
+        text-align: center;
+      }
+      #boot {
+        position: fixed;
+        inset: 0;
+        z-index: 1000;
+        display: grid;
+        place-content: center;
+        justify-items: center;
+        gap: clamp(18px, 5vmin, 36px);
+        background:
+          radial-gradient(ellipse at center, #302236 0%, transparent 60%),
+          repeating-linear-gradient(130deg, #101019 0 9px, #12121c 9px 11px);
+        font:
+          700 clamp(16px, 3vmin, 23px) "Barlow Condensed",
+          sans-serif;
+      }
+      #boot h1 {
+        margin: 0;
+        transform: rotate(-5deg);
+        font:
+          italic 900 min(20vw, 16vh, 128px)/0.84 "Exo 2",
+          sans-serif;
+        letter-spacing: -0.05em;
+        paint-order: stroke fill;
+        -webkit-text-stroke: 0.1em #070819;
+        text-shadow:
+          0 0.055em #85a5d1,
+          0 0.13em #080915;
+      }
+      #boot strong {
+        display: block;
+        color: #ffd332;
+        text-shadow:
+          0 0.055em #f36b0b,
+          0 0.13em #080915;
+      }
+      #boot small {
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #dbeaff;
+      }
+      #boot i {
+        height: 8px;
+        width: min(58vw, 300px);
+        border: 3px solid #05050a;
+        border-radius: 4px;
+        box-shadow: 0 0 0 1px #585b75;
+        background: repeating-linear-gradient(
+            -60deg,
+            #ffbd28 0 10px,
+            #251811 10px 16px
+          )
+          0 0/37px 100%;
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        #boot i {
+          animation: feed 1s linear infinite;
+        }
+      }
+      @keyframes feed {
+        to {
+          background-position: 37px 0;
+        }
+      }
+      #boot button {
+        background: #ffc233;
+        color: #171121;
+        padding: 12px 30px;
+        border: 0;
+        border-radius: 8px;
+        font: inherit;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="boot" role="status">
+      <h1>DRILL<strong>VERSE</strong></h1>
+      <i aria-hidden="true"></i><small>Starting drill…</small>
+    </div>
+    <canvas
+      aria-label="Tap or hold the left or right side, or drag to steer"
+    ></canvas>
+    <div id="root"></div>
+    <script>
+      setTimeout(() => {
+        let b = document.querySelector("#boot");
+        if (b)
+          b.innerHTML =
+            'Loading interrupted. <button onclick="location.reload()">Retry</button>';
+      }, 15000);
+    </script>
+    <script type="module">
+      const fonts = Promise.all([
+        document.fonts.load('italic 900 24px "Exo 2"'),
+        document.fonts.load('700 18px "Barlow Condensed"'),
+      ]);
+      fonts
+        .then(() => import("./src/main.tsx"))
+        .catch(() => {
+          document.body.innerHTML =
+            '<div id="boot">Unable to start graphics or load game files. <button onclick="location.reload()">Retry</button></div>';
+        });
+    </script>
+  </body>
+</html>

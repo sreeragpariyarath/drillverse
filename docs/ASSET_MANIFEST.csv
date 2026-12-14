@@ -1,0 +1,316 @@
+﻿ID,Category,Item,Priority,Production status,Path,Provenance / license,Evidence
+A001,3D models,Drill MK I chassis,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A002,3D models,Drill MK II chassis,P1,Partial · shared rig with tier changes,src/rendering/drill.ts,Original procedural work,evidence/fixture-1.png through fixture-4.png
+A003,3D models,Drill MK III chassis,P1,Partial · shared rig with tier changes,src/rendering/drill.ts,Original procedural work,evidence/fixture-1.png through fixture-4.png
+A004,3D models,Drill MK IV chassis,P1,Partial · shared rig with tier changes,src/rendering/drill.ts,Original procedural work,evidence/fixture-1.png through fixture-4.png
+A005,3D models,Rotating mechanical drill head,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A006,3D models,Plasma drill head,P0,Partial · shared rig with tier changes,src/rendering/drill.ts,Original procedural work,evidence/fixture-1.png through fixture-4.png
+A007,3D models,Armour plating,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A008,3D models,Engine thrusters,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A009,3D models,Energy core,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A010,3D models,Engine vents,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A011,3D models,Hydraulic components,P0,Partial · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A012,3D models,Soft stone variants,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A013,3D models,Hard stone variants,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A014,3D models,Reinforced rock variants,P0,Partial · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A015,3D models,Dirt blocks,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A016,3D models,Gold ore deposits,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A017,3D models,Purple crystal clusters,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A018,3D models,Cyan crystal clusters,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A019,3D models,Rare red crystals,P1,Pending production,,,
+A020,3D models,Rare green crystals,P1,Partial · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A021,3D models,Core fragments,P1,Pending production,,,
+A022,3D models,Fossil skull,P1,Pending production,,,
+A023,3D models,Fossil rib cage,P1,Pending production,,,
+A024,3D models,Gas pocket,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A025,3D models,Treasure capsule,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A026,3D models,Repair capsule,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A027,3D models,Coolant capsule,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A028,3D models,Ancient relic,P1,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A029,3D models,Magma hazard,P1,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/fixture-3.png
+A030,3D models,Lava worm,P0,Pending production,,,
+A031,3D models,Alien energy anomaly,P1,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A032,3D models,Bedrock,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A033,3D models,Rock debris variants,P0,Partial · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A034,3D models,Crystal debris variants,P0,Partial · shared geometry or markers,src/rendering/scene.ts,Original procedural work,evidence/fixture-0.png through fixture-4.png
+A035,3D models,Underground structural ruins,P0,Pending production,,,
+A036,Materials,Painted orange metal,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A037,Materials,Brushed steel,P0,Partial · shared rig with tier changes,src/rendering/drill.ts,Original procedural work,evidence/fixture-1.png through fixture-4.png
+A038,Materials,Dark metallic armour,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A039,Materials,Damaged metal,P0,Pending production,,,
+A040,Materials,Emissive engine core,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A041,Materials,Glowing drill tip,P0,Implemented · review pending,src/rendering/drill.ts,Original procedural work,evidence/dive.png
+A042,Materials,Dirt material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A043,Materials,Soft rock material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A044,Materials,Hard rock material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A045,Materials,Reinforced rock material,P0,Partial · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A046,Materials,Gold material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A047,Materials,Amethyst material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A048,Materials,Cyan crystal material,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A049,Materials,Rare mineral materials,P1,Partial · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A050,Materials,Lava material,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/fixture-3.png
+A051,Materials,Fossil material,P1,Implemented · review pending,src/rendering/art.ts,Original procedural work,Ammonite in evidence/fixture-1.png
+A052,Materials,Alien technology material,P1,Pending production,,,
+A053,Materials,Rock normal texture,P0,Pending production,,,
+A054,Materials,Metal normal texture,P0,Pending production,,,
+A055,Materials,Crack texture atlas,P0,Pending production,,,
+A056,Materials,Dust texture,P0,Pending production,,,
+A057,Materials,Smoke texture,P0,Pending production,,,
+A058,Materials,Glow texture,P0,Implemented · review pending,src/rendering/art.ts,Original procedural work,evidence/entry.png and biome fixtures
+A059,Materials,Background texture atlas,P0,Pending production,,,
+A060,Materials,UI decorative texture,P0,Pending production,,,
+A061,UI components,Game logo,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A062,UI components,Top HUD,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A063,UI components,Depth counter,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A064,UI components,Best depth indicator,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A065,UI components,Hull bar,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A066,UI components,Heat bar,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A067,UI components,Energy bar,P0,Pending production,,,
+A068,UI components,Ore counter,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A069,UI components,Crystal counter,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A070,UI components,Core fragment counter,P1,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A071,UI components,Upgrade sidebar,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A072,UI components,Upgrade cards,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A073,UI components,Upgrade level indicator,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A074,UI components,Upgrade price indicator,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A075,UI components,Locked upgrade state,P0,Pending production,,,
+A076,UI components,Insufficient currency state,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A077,UI components,Primary button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A078,UI components,Secondary button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A079,UI components,Icon button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A080,UI components,Ability button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A081,UI components,Cooldown overlay,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A082,UI components,Pause button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A083,UI components,Settings button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A084,UI components,Close button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A085,UI components,Back button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A086,UI components,Navigation tabs,P0,Pending production,,,
+A087,UI components,Progress bar,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A088,UI components,Toggle switch,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A089,UI components,Volume slider,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A090,UI components,Tooltip,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A091,UI components,Modal,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A092,UI components,Toast,P0,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A093,UI components,Loading indicator,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A094,UI components,Warning indicator,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A095,UI components,Reward card,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A096,UI components,In-run perk lanes,P1,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A097,UI components,Mineral collection card,P1,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A098,UI components,Confirmation dialog,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A099,UI components,Touch steering area,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A100,UI components,Responsive HUD container,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A101,UI components,Daily challenge card,P1,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A102,UI components,Record indicator,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A103,UI components,Ad availability indicator,P0,Pending production,,,
+A104,UI components,Retry button,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A105,UI components,Error message component,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A106,Screens,Boot screen,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A107,Screens,Loading screen,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A108,Screens,Title screen,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A109,Screens,First-run tutorial,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A110,Screens,Gameplay screen,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A111,Screens,Pause overlay,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A112,Screens,Settings screen,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A113,Screens,Run-end summary,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A114,Screens,Upgrade garage,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A115,Screens,Drill selection,P0,Pending production,,,
+A116,Screens,Mineral collection,P1,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A117,Screens,Daily challenge,P1,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A118,Screens,Biome discovery overlay,P1,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A119,Screens,Perk selection overlay,P1,Retired in favour of steering choices,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A120,Screens,Revive offer,P0,Pending production,,,
+A121,Screens,Ad request overlay,P0,Pending production,,,
+A122,Screens,New record overlay,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A123,Screens,Game completion milestone,P0,Pending production,,,
+A124,Screens,Reset confirmation,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A125,Screens,Unsupported device screen,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A126,VFX,Engine exhaust,P0,Partial · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A127,VFX,Engine trail,P0,Partial · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A128,VFX,Drill glow,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A129,VFX,Contact sparks,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A130,VFX,Rock fragments,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A131,VFX,Rock dust,P0,Pending production,,,
+A132,VFX,Impact flash,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A133,VFX,Ground cracks,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A134,VFX,Small explosion,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A135,VFX,Large explosion,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A136,VFX,Shockwave ring,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A137,VFX,Crystal shards,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A138,VFX,Crystal pulse,P0,Partial · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A139,VFX,Gold pickup animation,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A140,VFX,Crystal pickup animation,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A141,VFX,Magnetic trails,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A142,VFX,Resource attraction vortex,P0,Partial · review pending,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A143,VFX,Lava splash,P0,Pending production,,,
+A144,VFX,Lava sparks,P0,Pending production,,,
+A145,VFX,Heat distortion,P0,Pending production,,,
+A146,VFX,Shield bubble,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A147,VFX,Shield impact ripple,P0,Pending production,,,
+A148,VFX,Overdrive aura,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A149,VFX,Speed lines,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A150,VFX,Damage vignette,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A151,VFX,Low hull pulse,P0,Pending production,,,
+A152,VFX,Overheat warning,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A153,VFX,Camera shake,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A154,VFX,Hit-stop,P0,Pending production,,,
+A155,VFX,Camera zoom impulse,P0,Pending production,,,
+A156,VFX,Ambient dust,P0,Implemented · review pending,src/rendering/scene.ts,Original procedural work,evidence/dive.png and landscape.png
+A157,VFX,Bloom,P0,Pending production,,,
+A158,VFX,Biome colour transition,P0,Pending production,,,
+A159,VFX,Upgrade energy burst,P0,Pending production,,,
+A160,VFX,Milestone celebration,P0,Pending production,,,
+A161,Animation and text,Title animation,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A162,Animation and text,Button hover animation,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A163,Animation and text,Button press animation,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A164,Animation and text,Panel entrance,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A165,Animation and text,Panel exit,P0,Pending production,,,
+A166,Animation and text,Counter increment,P0,Pending production,,,
+A167,Animation and text,Floating ore text,P0,Partial,src/rendering/scene.ts + src/main.tsx,Original procedural work,See docs/PROGRESS.md
+A168,Animation and text,Floating crystal text,P0,Pending production,,,
+A169,Animation and text,Combo text,P0,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A170,Animation and text,Critical hit text,P0,Pending production,,,
+A171,Animation and text,Chain reaction text,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A172,Animation and text,Rare discovery text,P1,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A173,Animation and text,New record text,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A174,Animation and text,Biome unlocked text,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A175,Animation and text,Upgrade complete text,P0,Partial · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A176,Animation and text,Low hull text,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A177,Animation and text,Overheat text,P0,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A178,Animation and text,Ability ready text,P0,Pending production,,,
+A179,Animation and text,Daily challenge text,P1,Implemented · review pending,src/main.tsx + src/ui/,Original UI + OFL fonts,tests/browser.mjs and evidence/
+A180,Animation and text,Run summary animation,P0,Partial,src/main.tsx + src/ui/,Original UI + OFL fonts,See docs/PROGRESS.md
+A181,Audio,Engine idle loop,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A182,Audio,Engine acceleration loop,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A183,Audio,Drill rotation loop,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A184,Audio,Soft rock impact,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A185,Audio,Hard rock impact,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A186,Audio,Metal impact,P0,Pending production,,,
+A187,Audio,Rock destruction variants,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A188,Audio,Crystal shatter variants,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A189,Audio,Gold pickup,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A190,Audio,Crystal pickup,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A191,Audio,Core fragment pickup,P1,Pending production,,,
+A192,Audio,Combo escalation,P0,Pending production,,,
+A193,Audio,Small explosion,P0,Pending production,,,
+A194,Audio,Large explosion,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A195,Audio,Gas ignition,P0,Pending production,,,
+A196,Audio,Lava bubbling,P0,Pending production,,,
+A197,Audio,Magnet activation,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A198,Audio,Magnet loop,P0,Pending production,,,
+A199,Audio,Shield activation,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A200,Audio,Shield impact,P0,Pending production,,,
+A201,Audio,Shield expiry,P0,Pending production,,,
+A202,Audio,Overdrive activation,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A203,Audio,Overdrive loop,P0,Pending production,,,
+A204,Audio,Hull damage,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A205,Audio,Low hull warning,P0,Pending production,,,
+A206,Audio,Overheat warning,P0,Pending production,,,
+A207,Audio,Repair sound,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A208,Audio,Coolant sound,P0,Pending production,,,
+A209,Audio,Button hover,P0,Pending production,,,
+A210,Audio,Button press,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A211,Audio,Upgrade purchase,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A212,Audio,New record,P0,Pending production,,,
+A213,Audio,Biome discovery,P1,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A214,Audio,Run-end sound,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A215,Audio,Cave ambience,P0,Pending production,,,
+A216,Audio,Crystal ambience,P0,Pending production,,,
+A217,Audio,Magma ambience,P1,Pending production,,,
+A218,Audio,Gameplay music loop,P0,Synth sketch · review pending,src/audio/sound.ts,Original procedural work,No listening signoff
+A219,Audio,Garage music loop,P0,Pending production,,,
+A220,Audio,Endgame music layer,P1,Pending production,,,
+A221,Engine,Game state machine,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A222,Engine,Fixed timestep simulation,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A223,Engine,Keyboard input,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A224,Engine,Pointer input,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A225,Engine,Touch input,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A226,Engine,Input arbitration,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A227,Engine,Player movement,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A228,Engine,Player acceleration,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A229,Engine,Steering inertia,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A230,Engine,Terrain generator,P0,Implemented · strips,src/engine/world.ts,Original procedural work,tests/core.test.ts
+A231,Engine,Seeded random generator,P0,Implemented · strips,src/engine/world.ts,Original procedural work,tests/core.test.ts
+A232,Engine,Chunk management,P0,Implemented · strips,src/engine/world.ts,Original procedural work,tests/core.test.ts
+A233,Engine,Collision detection,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A234,Engine,Swept collision checks,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A235,Engine,Terrain damage,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A236,Engine,Debris simulation,P0,Partial · bounded cosmetic particles,src/rendering/scene.ts,Original procedural work,evidence/landscape.png
+A237,Engine,Explosion propagation,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A238,Engine,Resource drops,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A239,Engine,Resource attraction,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A240,Engine,Inventory,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A241,Engine,Economy,P0,Implemented · review pending,src/engine/save.ts,Original procedural work,tests/core.test.ts
+A242,Engine,Upgrade manager,P0,Implemented · review pending,src/engine/save.ts,Original procedural work,tests/core.test.ts
+A243,Engine,Perk manager,P1,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A244,Engine,Hull system,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A245,Engine,Heat system,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A246,Engine,Energy system,P0,Pending production,,,
+A247,Engine,Ability manager,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A248,Engine,Cooldown manager,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A249,Engine,Combo system,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A250,Engine,Biome progression,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A251,Engine,Difficulty scaling,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A252,Engine,Daily challenge,P1,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A253,Engine,Record tracking,P0,Implemented · review pending,src/engine/run.ts,Original procedural work,tests/core.test.ts + tests/lifecycle.test.ts
+A254,Engine,Save system,P0,Implemented · review pending,src/engine/save.ts,Original procedural work,tests/core.test.ts
+A255,Engine,Save migration,P0,Pending production,,,
+A256,Engine,Audio manager,P0,Partial,src/audio/sound.ts,Original procedural work,Web Audio
+A257,Engine,Particle manager,P0,Partial · bounded cosmetic particles,src/rendering/scene.ts,Original procedural work,evidence/landscape.png
+A258,Engine,Camera controller,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A259,Engine,Graphics quality manager,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A260,Engine,Asset manager,P0,Pending production,,,
+A261,Publishing and QA,Standalone build,P0,Build verified,dist/standalone,See docs/PROGRESS.md,npm run build
+A262,Publishing and QA,CrazyGames build,P0,Pending production,,,
+A263,Publishing and QA,GamePix adapter,P1,Pending production,,,
+A264,Publishing and QA,GameDistribution adapter,P1,Pending production,,,
+A265,Publishing and QA,SDK initialization,P0,Pending production,,,
+A266,Publishing and QA,Gameplay lifecycle events,P0,Pending production,,,
+A267,Publishing and QA,Progress save integration,P0,Pending production,,,
+A268,Publishing and QA,Midgame ad handling,P0,Pending production,,,
+A269,Publishing and QA,Rewarded ad handling,P0,Pending production,,,
+A270,Publishing and QA,Ad failure handling,P0,Pending production,,,
+A271,Publishing and QA,Browser compatibility,P0,Partial · Chromium only,tests/,Original procedural work,docs/PROGRESS.md
+A272,Publishing and QA,Mobile compatibility,P0,Partial · Chromium only,tests/,Original procedural work,docs/PROGRESS.md
+A273,Publishing and QA,Accessibility settings,P0,Partial · Chromium only,tests/,Original procedural work,docs/PROGRESS.md
+A274,Publishing and QA,Performance profiling,P0,Partial · Chromium only,tests/,Original procedural work,docs/PROGRESS.md
+A275,Publishing and QA,Context loss recovery,P0,Implemented · review pending,src/engine/game.ts + src/rendering/scene.ts,Original procedural work,tests/browser.mjs + tests/lifecycle.test.ts
+A276,Publishing and QA,Automated gameplay tests,P0,Implemented · review pending,tests/,Original procedural work,npm test
+A277,Publishing and QA,Save corruption tests,P0,Implemented · review pending,tests/,Original procedural work,npm test
+A278,Publishing and QA,Cover artwork,P0,Pending production,,,
+A279,Publishing and QA,Square artwork,P0,Pending production,,,
+A280,Publishing and QA,Gameplay screenshots,P0,Captured · review pending,evidence/,Original procedural work,npm run e2e
+A281,Publishing and QA,Store description,P0,Pending production,,,
+A282,Publishing and QA,Controls documentation,P0,Implemented · review pending,README.md,Original procedural work,Controls
+A283,Publishing and QA,Asset licence manifest,P0,In review,public/licenses/,Third-party notices copied,docs/PROGRESS.md
+A284,3D models,Workshop dock,P0,Review pending,src/rendering/dock.ts,Original procedural work,evidence/titan.png
+A285,UI components,Workshop and worlds,P0,Review pending,src/ui/workshop.tsx,Original UI + OFL fonts,evidence/mobile-shop.png
+A286,Engine,Rigs and equipment,P0,Implemented,src/engine/catalog.ts,Original code,tests/drillverse.test.ts
+A287,Engine,Checkpoint restore,P0,Implemented,src/engine/checkpoint.ts,Original code,tests/drillverse.test.ts
+A288,Engine,Basic Launch lifecycle,P0,Portal verification pending,src/engine/platform.ts,Original adapter + remote CrazyGames SDK,tests/drillverse.test.ts
+A289,UI components,Workshop and sector glyphs,P1,Implemented,src/ui/workshop.tsx,Lucide and Feather notices in public/licenses/lucide.txt,evidence/equipment.png
+A290,UI components,Industrial bay,P0,Integrated,src/ui/art/bayB.webp,Generated for DRILLVERSE,evidence/garage.png
+A291,UI components,Part and upgrade atlas,P0,Integrated,src/ui/art/icons.webp,Generated for DRILLVERSE,evidence/equipment.png
+A292,UI components,World illustrations,P0,Integrated,src/ui/art/sectors.webp,Generated for DRILLVERSE,evidence/ice-map.png
+A293,Materials and textures,Themed terrain facets,P0,Integrated,src/ui/art/facets.webp,Generated for DRILLVERSE,evidence/frozen.png
+A294,3D models,Workshop attachment set,P0,Integrated,src/rendering/parts.js,Original procedural geometry,evidence/equipment.png
+A295,UI components,Sector-lit home shaft,P0,Superseded,src/ui/shaft.js,Original SVG,evidence/entry.png
+A296,Audio and music,Layered material and ability effects,P0,Integrated,src/audio/foley.ts,Original synthesis,tests/foley.test.ts
+A297,UI components,Live home mine,P0,Integrated,src/rendering/scene.ts,Shared gameplay renderer,evidence/home-1280.png
+A298,UI components,Font-first loading screen,P0,Integrated,index.html,Existing Fontsource fonts and original CSS,evidence/loading-mobile.png
+A299,UI components,Pickup confirmation and gem multiplier,P1,Integrated,src/main.tsx,Original CSS and existing gem icon,evidence/double-gems.png
+A300,Visual effects,Repair crosses and coolant shards,P1,Integrated,src/rendering/scene.ts,Original procedural geometry,tests/medicine.mjs
+A301,Visual effects,Bonus collection families,P1,Integrated,src/rendering/bonuses.ts,Original instanced effects,evidence/bonus-effects.png
+A302,Audio,13 bonus sound families,P1,Integrated,src/audio/foley.ts,Original Web Audio synthesis,tests/foley.test.ts
+A303,UI components,Pause bonus status list,P1,Integrated,src/main.tsx,Existing icon atlas,evidence/active-390.png
+A304,3D models,Phantom Reaper horn blades and reactor,P1,Integrated,src/rendering/drill.ts,Original procedural geometry,evidence/specialist-1.png
+A305,3D models,Frostbreaker crystal crowns and cutters,P1,Integrated,src/rendering/drill.ts,Original procedural geometry,evidence/specialist-2.png
+A306,3D models,Phantom Reaper reliquary chassis and lance,P1,Integrated,src/rendering/drill.ts,Original procedural geometry,evidence/specialist-dive-1.png
+A307,3D models,Frostbreaker crawler cab and milling drums,P1,Integrated,src/rendering/drill.ts,Original procedural geometry,evidence/specialist-dive-2.png
+A308,UI components,Touch steering arrows,P0,Retired,src/main.tsx,Original SVG and CSS,evidence/touch-390.png
+A309,UI components,Compact menu artwork fallback sheets,P1,Integrated,scripts/menu-previews.mjs,Derived from existing icon sector and workshop artwork,evidence/worlds-blocked.png
+A310,3D models,Crypt Warden and hex eye,P1,Integrated,src/rendering/hunters.ts,Original procedural geometry,evidence/hunter-1.png
+A311,3D models,Frost Titan and spike trap,P1,Integrated,src/rendering/hunters.ts,Original procedural geometry,evidence/hunter-2.png
+A312,Textures,Hunter and trap atlas,P1,Integrated,src/ui/art/hunters.webp,Generated with OpenAI ImageGen for DRILLVERSE and packed as WebP,evidence/hunter-phone-1.png
+A313,Textures,Basalt King and steam vents,P1,Integrated,src/ui/art/basalt.webp,Generated with OpenAI ImageGen for DRILLVERSE and packed as WebP,evidence/hunter-0.png
+A314,Textures,Crab bat wolf saw skeletal hand and icicles,P1,Integrated,src/ui/art/patrol.webp,Generated with OpenAI ImageGen for DRILLVERSE and packed as WebP,evidence/patrol-phone-2.png
+A315,Textures,Endless guardian heads and terrain atlas,P1,Integrated,src/ui/art/overlords.webp + strata.webp,OpenAI ImageGen original assets,evidence/expedition-4.png

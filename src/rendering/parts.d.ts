@@ -1,0 +1,1 @@
+export function attachment(id:number): import("three").Group

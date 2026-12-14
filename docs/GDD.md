@@ -1,0 +1,27 @@
+# Game design document
+## Product
+Deepcore Rush — Dig. Explode. Upgrade. Go deeper. Single-player browser arcade destruction/incremental roguelite. Hook: how deep can you get before your drill breaks? Audience casual desktop/mobile players. No registration, install or network dependency for core gameplay. Primary monetization optional platform ads, never mandatory progression.
+## Core loop
+Start dive → automatically descend → steer towards ore/away from hazards → destroy terrain → collect resources/chain explosions → reach milestones → death or voluntary cash-out → bank rewards once → buy upgrades → dive again. Early runs target 60–180 sec. Every run provides progress. Skill matters through route choices and timed abilities. In-run perks pause simulation while choosing. Persistent upgrades must visibly alter drill.
+## Controls
+A/D or arrows steer; pointer drag / touch drag also steer; Q magnet, E overdrive, R shield, Esc/P pause. Mobile three large ability buttons and pause. Inertia/acceleration, bounded velocity, smooth banking. Simultaneous opposite keys neutral; pointer vs keyboard precedence explicit; release on blur/cancel. No forced joystick.
+## First ten minutes (targets)
+0–10s: one tap to start, 1.5s maximum skippable startup, obvious soft rocks and ore, contextual steering hint. 10–45s: ore particles fly to meter, combo escalation, first gas explosion. 45–90s: first run summary and affordable upgrade (even if weak player). 1.5–3min: noticeably faster drill and first crystal chain. 3–5min: fossil biome, treasure capsule/perk choice. 5–7min: magma/moving hazard telegraph. 7–10min: target 1000m crystal caverns, advanced tech. These are balance targets, not promised timings; adjust after simulation/playtest.
+## Biomes
+|Depth m|Biome|Identity/mechanic|
+|---|---|---|
+|0–249|Surface Mines|Earth/amber, soft rock and gold, onboarding|
+|250–999|Fossil Depths|Slate/amber, fossils, gas, unstable terrain, capsules|
+|1000–2499|Crystal Caverns|Violet/cyan, crystal chains, magnetic ore|
+|2500–4999|Magma Abyss|Black/red, heat, molten terrain, moving magma hazards|
+|5000+|Alien Core|Green/violet, relics, anomalies, exotic resources, endless scaling|
+Depth ranges provisional. New palettes, materials, sounds, distinct mechanics; transitions must not interrupt active control unfairly.
+## Objects
+Dirt instant break; soft stone low resistance; hard stone high resistance; reinforced stone higher resistance; gold ore primary currency; amethyst adjacent reaction; cyan crystal energy or crystal currency; rare mineral collection and bonus; gas pocket area explosion; unstable rock collapses; fossil discovery reward; mystery capsule run perk; repair capsule restores hull; coolant reduces heat; magma damages and heats; ancient relic temporary ability; energy anomaly local modifier; bedrock boundary; optional lava worm moving telegraphed hazard. Each has collision/damage state, drop, sound, effect and readability rules. Generate accessible paths, never require locked abilities.
+## Abilities
+Magnet Pulse Q: pulls resources, provisional 12s cooldown / 4s active. Overdrive E: boosts speed/power, 18s / 3.5s. Shield R: temporary protection, 25s / 4s. Cooldowns simulation time; no activation outside gameplay; compatible stacking; no tunneling, unsafe shield expiration or key repeat. Each starts ready unless tutorial restricts explicitly. Clear cooldown display. Cosmetic effects never change outcomes.
+## Progression
+Ore common; crystals uncommon; core fragments milestone rewards. Upgrade price round(base * 1.45^(nextLevel-1)); caps and base prices configurable. First purchase guaranteed achievable without ads; no wait gates. Twelve upgrades: power, hull, cooling, thrust, steering, magnet, cargo yield, crystal amplifier, shield duration, overdrive power, energy capacitor/cooldown, repair. Four drill visual tiers: MK I Pioneer, MK II Excavator, MK III Plasma Fang, MK IV Core Devourer. Tier thresholds provisional. Upgrade purchase atomic, locked/insufficient states explicit. Prevent infinite inflation with safe integer caps.
+Perk pool target 24: power, heat reduction, speed, magnet range, ore yield, crystal yield, hull, repair, blast radius, chain reach, combo duration, combo bonus, shield duration, shield recovery, overdrive duration, overdrive power, magnet duration, magnet recovery, coolant pickup, relic duration, emergency shield, emergency repair, brittle rock, rare discovery. Define actual numerical modifiers and stacking caps in config; choice of 3, no unusable offers. Run-only perks reset. 30 distinct mineral discoveries with silhouettes and explicit names; avoid fake rarity claims. Daily seeded challenge fixed starter configuration, local best depth, no global ranking. Missions examples: destroy 3 gas pockets in one chain, 600m without damage, collect 150 crystals, reach Fossil Depths with MK II. No loss for missed days.
+## Run end and economy rules
+Fatal hull state once; explicit pause-menu cash-out; summary depth, ore, crystals, discoveries, record, upgrades. Optional rewarded revive (Full Launch only; no loss of earned resources if declined); settle once after choice. Restart clears transient effects, timers, queues and input. Save permanent data transactionally. Progression after max upgrades remains record/challenge based. Balance initial resource yields, run length and hazard frequency with deterministic simulations and manual play.
